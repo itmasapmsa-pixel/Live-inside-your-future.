@@ -1,0 +1,6 @@
+{
+  "name": "LUXORA – Smart Living OS",
+  "description": "An immersive 3D three-storey virtual luxury villa combined with a unified smart home automation platform, energy centre, and household life simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
